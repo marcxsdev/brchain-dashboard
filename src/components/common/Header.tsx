@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import NotificationBell from "../ui/NotificationBell";
 
 const MOCK_NOTIFICATIONS = [
@@ -20,13 +21,15 @@ const MOCK_NOTIFICATIONS = [
 const Header = () => {
   return (
     <header className="flex py-6 px-22 justify-between border-b border-black/20">
-      <Image
-        src="/images/brchainlogo.png"
-        alt="Logo da BRChain"
-        width={315}
-        height={90}
-        priority
-      />
+      <Link href="/">
+        <Image
+          src="/images/brchainlogo.png"
+          alt="Logo da BRChain"
+          width={315}
+          height={90}
+          priority
+        />
+      </Link>
 
       <div className="flex items-center gap-8.5">
         <NotificationBell notifications={MOCK_NOTIFICATIONS} />
