@@ -51,7 +51,7 @@ const NotificationBell: React.FC<NotificationBellProps> = ({
           <div className="max-h-[200px] overflow-y-hidden">
             {notifications.map((notification) => (
               <div key={notification.id} className="flex py-3 items-center">
-                <div className="flex-grow">
+                <div className="grow">
                   <p className="text-black text-base font-medium max-w-[360px]">
                     {notification.title}
                   </p>

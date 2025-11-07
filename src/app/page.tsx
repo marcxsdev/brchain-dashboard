@@ -1,10 +1,9 @@
-import Header from "@/components/common/Header";
-import Image from "next/image";
+import DashboardLayout from "@/components/common/DashboardLayout";
 
 export default function Home() {
   return (
     <div className="">
-      <Header />
+      <DashboardLayout />
     </div>
   );
 }
